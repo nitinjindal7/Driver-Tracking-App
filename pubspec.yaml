@@ -1,0 +1,30 @@
+name: driver_saarthi
+description: Driver Saarthi - Full Flutter Android-ready project scaffold
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  easy_localization: ^3.0.1
+  geolocator: ^9.0.2
+  shared_preferences: ^2.0.15
+  google_maps_flutter: ^2.2.5
+  sqflite: ^2.0.0+4
+  path_provider: ^2.0.11
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/langs/en.json
+    - assets/langs/hi.json
+    - assets/langs/pa.json
